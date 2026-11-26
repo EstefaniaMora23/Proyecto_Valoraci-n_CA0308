@@ -18,11 +18,69 @@ format:
 
 
 ## Recapitulando lo planteado en la segunda entrega
-hola
+
+::: {.columns}
+
+::: {.column width="49%"}
+
+**Hallazgo**
+
+SpaceX declaró que no cubre el riesgo cambiario.^[Space Exploration Technologies Corp. (2026, p. 127).]
+
+\vspace{1cm}
+
+**Recursos iniciales**
+
+- Prima neta: **USD 167.779**.
+
+- Liquidez estimada: **USD 2,93 millones**.
+
+:::
+
+::: {.column width="49%"}
+
+**Estructura propuesta**
+
+- **50 % del nominal:** forward de compra de dólares a **89,72 INR/USD**.
+- **50 % del nominal:** collar con call comprada a **K = 90** y put vendida a **K = 88**.
 
 
-## Actualización del tipo de cambio USD/INR
-hola
+**Decisión del grupo**
+
+Cobertura estática a un año sobre el **70 % del ingreso neto anual estimado**.
+
+**Nominal cubierto:** USD 55,16 millones.
+
+:::
+
+:::
+
+
+## Actualización de la serie del tipo de cambio USD/INR
+
+\vspace{0.3cm}
+
+::: {.columns}
+
+::: {.column width="42%"}
+
+\small
+
+- **Período actualizado:** enero de 2015 al 13 de noviembre de 2026.^[Board of Governors of the Federal Reserve System (s. f.), serie DEXINUS.]
+
+- Los días sin cotización se mantuvieron como **datos faltantes**.
+
+- El tipo de cambio pasó de aproximadamente **63 a 94 INR por USD**. Esto refleja una **depreciación de la rupia**, más visible desde 2022.
+
+:::
+
+::: {.column width="58%"}
+
+![](serie_usd_inr.png){width=100%}
+
+:::
+
+:::
 
 
 ## Resultado del desempeño de las coberturas 
@@ -47,3 +105,34 @@ hola
 ## Desempeño de la cobertura del 30 \%
 hola
 
+## Coberturas utilizadas por la empresa y comparación con la propia
+
+\vspace{0.3cm}
+
+::: {.columns}
+
+::: {.column width="49%"}
+
+**Coberturas y protecciones reportadas**^[Space Exploration Technologies Corp. (2025, 2026a, 2026b).]
+
+- SpaceX declaró que **no cubre el riesgo cambiario**.
+
+- Contrata **seguros por daños a terceros** durante los lanzamientos, pero generalmente no asegura sus satélites en órbita.
+
+- Utiliza **cartas de crédito y fianzas** para respaldar obligaciones.
+
+:::
+
+::: {.column width="49%"}
+
+**Nuestra propuesta**
+
+- Cubrir el **70 % de la exposición anual estimada** de Starlink India.
+
+- Utilizar un **forward y un collar** frente a la depreciación de la rupia.
+
+- **Comparación:** las protecciones reportadas por SpaceX atienden otros riesgos; nuestra estrategia se dirige al **USD/INR**.
+
+:::
+
+:::
