@@ -1,0 +1,49 @@
+---
+title: "Proyecto grupal: Valoración de instrumentos financieros I"
+subtitle: "Tercer entregable: impacto posterior e informe final"
+author: "Alexandra González, Estefanía Mora y César Salazar"
+format:
+  beamer:
+    theme: moloch
+    themeoptions:
+      - progressbar=frametitle
+    toc: false
+    aspectratio: 169
+    navigation: empty
+    fontsize: 11pt
+    number-sections: false
+    include-in-header:
+      - file: estilo_starlink.tex
+---
+
+
+## Recapitulando lo planteado en la segunda entrega
+hola
+
+
+## Actualización del tipo de cambio USD/INR
+hola
+
+
+## Resultado del desempeño de las coberturas 
+\small
+\vspace{0.3cm}
+- **Fecha de inicio de los contratos:** 01 de abril de 2025.  \vspace{0.3cm}
+
+- **Fecha de finalización de los contratos**: 01 de abril de 2026. 
+
+
+\vspace{0.3cm}
+
+| Dato | Valor |
+|---|---:|
+| Tipo de cambio a la fecha de inicio | 85.46 USD/INR |
+| Tipo de cambio a la fecha de finalización | 93.21 USD/INR |
+| Tipo de cambio bajo el Forward | 89.72 USD/INR |
+| Tipo de cambio de ejercicio Call | 90.00 USD/INR |
+| Tipo de cambio de ejercicio Put | 88.00 USD/INR |
+
+
+## Desempeño de la cobertura del 30 \%
+hola
+
