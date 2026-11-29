@@ -16,7 +16,6 @@ format:
       - file: estilo_starlink.tex
 ---
 
-
 ## Recapitulando lo planteado en la segunda entrega
 
 ::: {.columns}
@@ -24,38 +23,35 @@ format:
 ::: {.column width="49%"}
 \small
 
-**Hallazgo**
+**Objetivo**
 
-SpaceX declaró que no cubre el riesgo cambiario.^[Space Exploration Technologies Corp. (2026, p. 127).]
+Proteger los ingresos en rupias frente a una **subida del dólar**.
 
-\vspace{1cm}
+\vspace{0.5cm}
 
-**Recursos iniciales**
+**Cobertura elegida**
 
-- Prima neta: **USD 167.779**.
-
-- Liquidez estimada: **USD 2,93 millones**.
+- **70 %** del ingreso neto anual estimado.
 
 :::
 
 ::: {.column width="49%"}
 \small
-**Estructura propuesta**
 
-- **50 % del nominal:** forward de compra de dólares a **89,72 INR/USD**.
-- **50 % del nominal:** collar con call comprada a **K = 90** y put vendida a **K = 88**.
+**Instrumentos**
 
+- **50 % forward:** fija el tipo de cambio.
+- **50 % collar:** call comprada y put vendida.
 
-**Decisión del grupo**
+\vspace{0.5cm}
 
-Cobertura estática a un año sobre el **70 % del ingreso neto anual estimado**.
+**Plazo y estrategia**
 
-**Nominal cubierto:** USD 55,16 millones.
-
-:::
+Cobertura **estática a un año**, mantenida hasta el vencimiento.
 
 :::
 
+:::
 
 ## Actualización de la serie del tipo de cambio USD/INR
 
@@ -291,10 +287,45 @@ Ingreso total en dólares & \$74,390,153.52 \\
 ::::
 
 
+## Desempeño de la cobertura frente a un cambio en la tendencia
 
+Se simulan caídas respecto al tipo de cambio inicial de **85,46 INR por USD** (mercado), comparando coberturas del **30 % y 100 %**.
 
+| Instrumento | Comportamiento ante la caída |
+|:--|:--|
+| **Forward** | Obliga a comprar dólares a 89,72, por encima del mercado. |
+| **Call comprada** | No se ejerce, pues comprar dólares en el mercado resulta más barato. |
+| **Put vendida** | La contraparte la ejerce y obliga a comprar dólares a 88. |
 
+**La caída favorece a la empresa, pero genera resultados desfavorables en la cobertura.**
 
+## Desempeño de la cobertura ante una caída del tipo de cambio del 3\%, 5\% y 10\%
+
+**Ingreso final en millones de USD**
+
+| Escenario | Tipo de cambio final | Cobertura del 30 % | Cobertura del 100 % |
+|:--|--:|--:|--:|
+| **Original** | 93,2100 | 74,99 | 76,38 |
+| **Caída del 3 %** | 82,8962 | 82,29 | 79,12 |
+| **Caída del 5 %** | 81,1870 | 83,65 | 79,56 |
+| **Caída del 10 %** | 76,9140 | 87,33 | 80,74 |
+
+- Las caídas se calculan respecto al tipo de cambio inicial de **85,46**.
+
+- En el escenario original, cubrir el 100 % genera un mayor ingreso; ante las caídas, la cobertura del 30 % obtiene mejores resultados.
+
+## Análisis general del escenario
+
+- **Mayor ingreso en dólares**  
+Al caer el tipo de cambio, los ingresos en rupias se convierten en una mayor cantidad de dólares.
+
+- **Efecto desfavorable sobre la cobertura** 
+El forward y la put obligan a comprar dólares por encima del precio de mercado, mientras que la call no se ejerce.
+
+- **Mayor cobertura no implica mayor ingreso**
+La cobertura del 30 % permite aprovechar más la caída del tipo de cambio que la del 100 %.
+
+**Los resultados de este análisis ratifican la viabilidad de la cobertura propuesta, puesto que a pesar de aplicar situaciones adversas para la cobertura, la empresa continúa percibiendo mejores resultados en comparación a la ausencia de esta protección.**
 
 ## Coberturas utilizadas por la empresa y comparación con la propia
 
