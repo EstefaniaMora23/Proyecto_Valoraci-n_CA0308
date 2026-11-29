@@ -22,6 +22,7 @@ format:
 ::: {.columns}
 
 ::: {.column width="49%"}
+\small
 
 **Hallazgo**
 
@@ -38,7 +39,7 @@ SpaceX declaró que no cubre el riesgo cambiario.^[Space Exploration Technologie
 :::
 
 ::: {.column width="49%"}
-
+\small
 **Estructura propuesta**
 
 - **50 % del nominal:** forward de compra de dólares a **89,72 INR/USD**.
@@ -64,13 +65,17 @@ Cobertura estática a un año sobre el **70 % del ingreso neto anual estimado**.
 
 ::: {.column width="42%"}
 
-\small
+\footnotesize
+\vspace{0.2cm}
 
-- **Período actualizado:** enero de 2015 al 13 de noviembre de 2026.^[Board of Governors of the Federal Reserve System (s. f.), serie DEXINUS.]
+- **Período actualizado:** enero de 2015 al 13 de noviembre de 2026.^[Board of Governors of the Federal Reserve System (s. f.), serie DEXINUS.] \vspace{0.3cm}
 
-- Los días sin cotización se mantuvieron como **datos faltantes**.
+
+- Los días sin cotización se mantuvieron como **datos faltantes**. \vspace{0.3cm}
 
 - El tipo de cambio pasó de aproximadamente **63 a 94 INR por USD**. Esto refleja una **depreciación de la rupia**, más visible desde 2022.
+
+\vspace{0.7cm}
 
 :::
 
@@ -103,7 +108,193 @@ Cobertura estática a un año sobre el **70 % del ingreso neto anual estimado**.
 
 
 ## Desempeño de la cobertura del 30 \%
-hola
+:::: {.columns align="top"}
+
+::: {.column width="55%"}
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lr}
+\hline
+\rowcolor{tinta}\textcolor{white}{\textbf{Dato}} & \textcolor{white}{\textbf{Resultado}}\\
+\hline
+Ingreso de dólares Forward & \$11,592,576.14244  \\
+Ingreso de dólares Call & \$5,778,255.17500 \\
+Ingreso de dólares Put & \$0  \\
+Monto sin asegurar en dólares & \$52,038,153.84409 \\
+Monto asegurado bajo el Put en dólares & \$5,579,261.51432 \\
+Ingreso total en dólares & \$74,988,246.68 \\
+\end{tabular}
+\end{table}
+
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="38%"}
+\centering
+\footnotesize
+**Tipos de cambio al vencimiento**
+
+- Mercado: 93.21 USD/INR
+
+- Forward (comprado): 89.72 USD/INR
+
+- Call (comprada): 90.00 USD/INR
+
+- Put (vendida):  88.00 USD/INR
+
+:::
+
+::::
+
+
+
+## Desempeño de la cobertura del 70 \%
+
+:::: {.columns align="top"}
+
+::: {.column width="55%"}
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lr}
+\hline
+\rowcolor{tinta}\textcolor{white}{\textbf{Dato}} & \textcolor{white}{\textbf{Resultado}}\\
+\hline
+Ingreso de dólares Forward & \$27,049,344.33237  \\
+Ingreso de dólares Call & \$13,482,595.40833 \\
+Ingreso de dólares Put & \$0  \\
+Monto sin asegurar en dólares & \$22,235,487.60381 \\
+Monto asegurado bajo el Put en dólares & \$13,018,276.86675 \\
+Ingreso total en dólares & \$75,785,704.21 \\
+\end{tabular}
+\end{table}
+
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="38%"}
+\centering
+\footnotesize
+**Tipos de cambio al vencimiento**
+
+- Mercado: 93.21 USD/INR
+
+- Forward (comprado): 89.72 USD/INR
+
+- Call (comprada): 90.00 USD/INR
+
+- Put (vendida):  88.00 USD/INR
+
+:::
+
+::::
+
+
+
+
+## Desempeño de la cobertura del 100 \%
+:::: {.columns align="top"}
+
+::: {.column width="55%"}
+\begin{table}[ht]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lr}
+\hline
+\rowcolor{tinta}\textcolor{white}{\textbf{Dato}} & \textcolor{white}{\textbf{Resultado}}\\
+\hline
+Ingreso de dólares Forward & \$38,641,920.47481  \\
+Ingreso de dólares Call & \$19,260,850.58333 \\
+Ingreso de dólares Put & \$0  \\
+Monto sin asegurar en dólares & -\$116,512.07640 \\
+Monto asegurado bajo el Put en dólares & \$18,597,538.38108 \\
+Ingreso total en dólares & \$76,383,797.36 \\
+\end{tabular}
+\end{table}
+
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="38%"}
+\centering
+\footnotesize
+**Tipos de cambio al vencimiento**
+
+- Mercado: 93.21 USD/INR
+
+- Forward (comprado): 89.72 USD/INR
+
+- Call (comprada): 90.00 USD/INR
+
+- Put (vendida):  88.00 USD/INR
+
+:::
+
+::::
+
+
+
+## ¿Qué pasaría si la empresa no estuviera cubierta?
+- Sin cobertura, el ingreso anual se intercambia al tipo de cambio de mercado a la fecha de finalización: **93.21 USD/INR**. 
+
+\begin{table}[ht]
+\centering
+\large
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lr}
+\hline
+\rowcolor{tinta}\textcolor{white}{\textbf{Dato}} & \textcolor{white}{\textbf{Resultado}}\\
+\hline
+Ingreso total en rupias & {\rupeafont ₹}6.933.906.210  \\
+Ingreso total en dólares & \$74,390,153.52 \\
+\end{tabular}
+\end{table}
+
+
+
+## Análisis general del desempeño 
+
+::: {.columns}
+
+::: {.column width="55%"}
+\vspace{0.65cm}
+\includegraphics[width=\linewidth]{desempeño_cobertura.png}
+:::
+
+::: {.column width="45%"}
+\footnotesize
+
+- La opción put no fue ejercida por la contraparte. \vspace{0.2cm}
+
+- La opción call sí fue ejercida por SpaceX en todos los escenarios. \vspace{0.2cm}
+
+- El contrato Forward produjo resultados favorables para la empresa.  \vspace{0.2cm}
+
+- Bajo la cobertura propuesta los resultados fueron mayormente favorables.  \vspace{0.1cm}
+
+- **Fenómeno visualizado:** un mayor nivel de cobertura produce el alcance de mejores resultados. 
+
+
+:::
+::::
+
+
+
+
+
+
 
 ## Coberturas utilizadas por la empresa y comparación con la propia
 
@@ -112,27 +303,31 @@ hola
 ::: {.columns}
 
 ::: {.column width="49%"}
+\small
 
-**Coberturas y protecciones reportadas**^[Space Exploration Technologies Corp. (2025, 2026a, 2026b).]
+**Coberturas y protecciones reportadas**^[Space Exploration Technologies Corp. (2025, 2026a, 2026b).] 
 
-- SpaceX declaró que **no cubre el riesgo cambiario**.
+- SpaceX declaró que **no cubre el riesgo cambiario**. \vspace{0.2cm}
 
-- Contrata **seguros por daños a terceros** durante los lanzamientos, pero generalmente no asegura sus satélites en órbita.
+- Contrata **seguros por daños a terceros** durante los lanzamientos, pero generalmente no asegura sus satélites en órbita. \vspace{0.2cm}
 
 - Utiliza **cartas de crédito y fianzas** para respaldar obligaciones.
+
+\vspace{0.3cm}
 
 :::
 
 ::: {.column width="49%"}
+\small
 
 **Nuestra propuesta**
 
-- Cubrir el **70 % de la exposición anual estimada** de Starlink India.
+- Cubrir el **70 % de la exposición anual estimada** de Starlink India. \vspace{0.2cm}
 
-- Utilizar un **forward y un collar** frente a la depreciación de la rupia.
+- Utilizar un **forward y un collar** frente a la depreciación de la rupia. \vspace{0.2cm}
 
 - **Comparación:** las protecciones reportadas por SpaceX atienden otros riesgos; nuestra estrategia se dirige al **USD/INR**.
 
 :::
 
-:::
+::::
