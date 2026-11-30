@@ -327,6 +327,118 @@ La cobertura del 30 % permite aprovechar más la caída del tipo de cambio que l
 
 **Los resultados de este análisis ratifican la viabilidad de la cobertura propuesta, puesto que a pesar de aplicar situaciones adversas para la cobertura, la empresa continúa percibiendo mejores resultados en comparación a la ausencia de esta protección.**
 
+## Impacto en la caja
+
+\small
+
+- **Caja requerida** = prima neta + margen inicial (5 % del forward y de la put corta) + margen de variación.
+- Valoración diaria con Garman–Kohlhagen
+
+\vspace{0.2cm}
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lrrrrr}
+\hline
+\rowcolor{tinta}\textcolor{white}{\textbf{Nivel}} & \textcolor{white}{\textbf{Prima neta}} & \textcolor{white}{\textbf{Margen inicial}} & \textcolor{white}{\textbf{Margen variación máx.}} & \textcolor{white}{\textbf{Caja máxima}} & \textcolor{white}{\textbf{\% del ingreso}}\\
+\hline
+30 \% & 38,123 & 875,108 & 695,385 & 1,608,616 & 1.98 \% \\
+\textbf{70 \%} & \textbf{88,955} & \textbf{2,041,918} & \textbf{1,622,565} & \textbf{3,753,438} & \textbf{4.63 \%} \\
+100 \% & 127,078 & 2,917,026 & 2,317,950 & 5,362,054 & 6.61 \% \\
+\hline
+\end{tabular}
+\end{table}
+
+
+## ¿Cuándo se exigió el efectivo y cuál fue el peor momento?
+
+:::: {.columns}
+
+::: {.column width="55%"}
+\vspace{0.5cm}
+\includegraphics[width=\linewidth]{caja_requerida.png}
+:::
+
+::: {.column width="45%"}
+\footnotesize
+
+- **Desde el primer día:** el forward se pactó a 89.72 con base en 88, pero el mercado abrió en 85.46. \vspace{0.2cm}
+
+- **Peor momento fue en 5 de mayo de 2025**. El USD/INR tocó su mínimo (84.27) y, al 70 %, la caja llegó a USD 3.75 millones. \vspace{0.2cm}
+
+- **Mayor reposición diaria:** 30 de abril de 2025, USD 337,961 al 70 %. \vspace{0.2cm}
+
+- **Última llamada de margen:** 25 de noviembre de 2025. \vspace{0.2cm}
+
+- **Al vencimiento (93.21):** se libera el margen inicial; el forward paga USD 1.01 millones y la call USD 0.46 millones.
+:::
+
+::::
+
+## Rentabilidad
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lrrr}
+\hline
+\rowcolor{tinta}\textcolor{white}{\textbf{Nivel}} & \textcolor{white}{\textbf{Ingreso total (USD)}} & \textcolor{white}{\textbf{Ganancia frente a no cubrir}} & \textcolor{white}{\textbf{\% del ingreso sin cobertura}}\\
+\hline
+Sin cobertura & 74,390,154 & -- & -- \\
+30 \% & 74,988,247 & 598,093 & 0.80 \% \\
+\textbf{70 \%} & \textbf{75,785,704} & \textbf{1,395,551} & \textbf{1.88 \%} \\
+100 \% & 76,383,797 & 1,993,644 & 2.68 \% \\
+\hline
+\end{tabular}
+\end{table}
+
+\small
+
+- **Fue rentable en los tres niveles:** la rupia se depreció 9.07 % (de 85.46 a 93.21) que es el riesgo cubierto.
+- **Al 70 %:** el forward aportó USD 1,012,791 y la call USD 464,319.
+- **Financiar la caja** costaría como máximo USD 98,030, el 7.0 % de la ganancia.
+
+## Decisión
+
+:::: {.columns}
+
+::: {.column width="50%"}
+\footnotesize
+
+**Con lo que se sabía el 1 de abril de 2025**
+
+- **Dirección:** la empresa recibe INR y necesita USD; el forward largo y la call larga cubren la subida del USD/INR. \vspace{0.15cm}
+- **Tamaño:** el 70 % deja margen ante errores de proyección del ingreso. \vspace{0.15cm}
+- **Costo:** prima neta de USD 88,955 (0.11 % del ingreso). \vspace{0.15cm}
+- **Liquidez:** caja máxima de USD 3.75 millones (4.63 % del ingreso).
+:::
+
+::: {.column width="50%"}
+\footnotesize
+
+**Si la rupia se hubiera apreciado (USD frente a no cubrir)**
+
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lrr}
+\hline
+\rowcolor{tinta}\textcolor{white}{\textbf{USD/INR final}} & \textcolor{white}{\textbf{70 \%}} & \textcolor{white}{\textbf{100 \%}}\\
+\hline
+$-3$ \% (82.90) & $-3{,}167{,}308$ & $-4{,}524{,}725$ \\
+$-5$ \% (81.19) & $-4{,}093{,}743$ & $-5{,}848{,}204$ \\
+$-10$ \% (76.91) & $-6{,}589{,}971$ & $-9{,}414{,}244$ \\
+\hline
+\end{tabular}
+:::
+
+::::
+
+\vspace{0.3cm}
+\small
+La decisión fue correcta pues protegió el riesgo identificado a bajo costo. A cambio, compromete liquidez y renuncia a parte de la mejora si la rupia se aprecia.
+
 ## Coberturas utilizadas por la empresa y comparación con la propia
 
 \vspace{0.3cm}
