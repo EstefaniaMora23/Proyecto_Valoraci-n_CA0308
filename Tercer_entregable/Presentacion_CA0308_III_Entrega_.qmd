@@ -64,12 +64,14 @@ Cobertura **estática a un año**, mantenida hasta el vencimiento.
 \footnotesize
 \vspace{0.2cm}
 
+- La serie se actualizó con los datos de la Reserva Federal de San Luis. \vspace{0.3cm}
+
 - **Período actualizado:** enero de 2015 al 13 de noviembre de 2026.^[Board of Governors of the Federal Reserve System (s. f.), serie DEXINUS.] \vspace{0.3cm}
 
 
 - Los días sin cotización se mantuvieron como **datos faltantes**. \vspace{0.3cm}
 
-- El tipo de cambio pasó de aproximadamente **63 a 94 INR por USD**. Esto refleja una **depreciación de la rupia**, más visible desde 2022.
+- **Tendencia a la alza** en el largo plazo: depreciación de la rupia.
 
 \vspace{0.7cm}
 
@@ -102,6 +104,40 @@ Cobertura **estática a un año**, mantenida hasta el vencimiento.
 | Tipo de cambio de ejercicio Call | 90.00 USD/INR |
 | Tipo de cambio de ejercicio Put | 88.00 USD/INR |
 
+## Aspectos a considerar 
+:::: {.columns align="top"}
+::: {.column width="45%"}
+
+\small
+- La opción put no fue ejercida por la contraparte. \vspace{0.2cm}
+
+- La opción call sí fue ejercida por SpaceX en todos los escenarios. \vspace{0.2cm}
+
+- El contrato Forward produjo resultados favorables para la empresa.  
+
+- **Monto sin asegurar en dólares**: ya incluye el rebajo de la prima neta pagada.
+
+:::
+::: {.column width="45%"}
+\centering
+\small
+\vspace{0.7cm}
+
+**Tipos de cambio al vencimiento**
+
+- Mercado: 93.21 USD/INR
+
+- Forward (comprado): 89.72 USD/INR
+
+- Call (comprada): 90.00 USD/INR
+
+- Put (vendida):  88.00 USD/INR
+
+:::
+
+
+::::
+
 
 ## Desempeño de la cobertura del 30 \%
 :::: {.columns align="top"}
@@ -116,6 +152,8 @@ Cobertura **estática a un año**, mantenida hasta el vencimiento.
 \hline
 \rowcolor{tinta}\textcolor{white}{\textbf{Dato}} & \textcolor{white}{\textbf{Resultado}}\\
 \hline
+Monto total asegurado & {\rupeafont ₹}2,080,171,863.00000 \\
+Monto total sin asegurar & {\rupeafont ₹}4,853,734,347.00000 \\
 Ingreso de dólares Forward & \$11,592,576.14244  \\
 Ingreso de dólares Call & \$5,778,255.17500 \\
 Ingreso de dólares Put & \$0  \\
@@ -133,6 +171,7 @@ Ingreso total en dólares & \$74,988,246.68 \\
 ::: {.column width="38%"}
 \centering
 \footnotesize
+\vspace{0.7cm}
 **Tipos de cambio al vencimiento**
 
 - Mercado: 93.21 USD/INR
@@ -163,6 +202,8 @@ Ingreso total en dólares & \$74,988,246.68 \\
 \hline
 \rowcolor{tinta}\textcolor{white}{\textbf{Dato}} & \textcolor{white}{\textbf{Resultado}}\\
 \hline
+Monto total asegurado & {\rupeafont ₹}4,853,734,347.00000 \\
+Monto total sin asegurar & {\rupeafont ₹}2,080,171,863.00000 \\
 Ingreso de dólares Forward & \$27,049,344.33237  \\
 Ingreso de dólares Call & \$13,482,595.40833 \\
 Ingreso de dólares Put & \$0  \\
@@ -180,6 +221,7 @@ Ingreso total en dólares & \$75,785,704.21 \\
 ::: {.column width="38%"}
 \centering
 \footnotesize
+\vspace{0.7cm}
 **Tipos de cambio al vencimiento**
 
 - Mercado: 93.21 USD/INR
@@ -209,6 +251,8 @@ Ingreso total en dólares & \$75,785,704.21 \\
 \hline
 \rowcolor{tinta}\textcolor{white}{\textbf{Dato}} & \textcolor{white}{\textbf{Resultado}}\\
 \hline
+Monto total asegurado & {\rupeafont ₹}6,933,906,210.00000  \\
+Monto total sin asegurar & {\rupeafont ₹}0 \\
 Ingreso de dólares Forward & \$38,641,920.47481  \\
 Ingreso de dólares Call & \$19,260,850.58333 \\
 Ingreso de dólares Put & \$0  \\
@@ -226,6 +270,7 @@ Ingreso total en dólares & \$76,383,797.36 \\
 ::: {.column width="38%"}
 \centering
 \footnotesize
+\vspace{0.7cm}
 **Tipos de cambio al vencimiento**
 
 - Mercado: 93.21 USD/INR
@@ -264,7 +309,7 @@ Ingreso total en dólares & \$74,390,153.52 \\
 
 ::: {.columns}
 
-::: {.column width="55%"}
+::: {.column width="60%"}
 \vspace{0.65cm}
 \includegraphics[width=\linewidth]{desempeño_cobertura.png}
 :::
